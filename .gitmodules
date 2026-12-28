@@ -1,0 +1,4 @@
+[submodule "dhd"]
+	path = dhd
+	url = https://github.com/sailfish-on-beryllium/droid-hal-device
+	branch = beryllium
