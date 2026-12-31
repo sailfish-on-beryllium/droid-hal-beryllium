@@ -1,4 +1,4 @@
-# From dhd/droid-hal-@DEVICE@.spec.template (DHD_PIN, hybris/pins.env).
+# From dhd/droid-hal-@DEVICE@.spec.template.
 # Macros are documented in dhd/droid-hal-device.inc.
 
 %define device beryllium
@@ -8,7 +8,7 @@
 %define device_pretty Poco F1
 
 # LVM boot/recovery images come from hybris/droid-hal-img-boot,
-# replacing installable_zip as in HADK factory.md:243-247.
+# replacing installable_zip as in the HADK (factory.md).
 %define have_custom_img_boot 1
 %define have_custom_img_recovery 1
 
@@ -18,7 +18,7 @@
 # system_root.mount + a bind system.mount instead (hybris/droid-configs/sparse).
 %define makefstab_skip_entries /system
 
-# aarch64 Android base (TARGET_ARCH := arm64); dhd/droid-hal-device.inc:14,433-440
+# aarch64 Android base (TARGET_ARCH := arm64); see dhd/droid-hal-device.inc
 %define droid_target_aarch64 1
 
 %include rpm/dhd/droid-hal-device.inc
